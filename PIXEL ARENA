@@ -1,0 +1,22 @@
+!DOCTYPE HTML
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PIXEL ARENA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎮 PIXEL ARENA</h1>
+    <p>La tua arena. I tuoi amici. Le tue sfide!</p>
+  </header>
+
+  <main>
+    <h2>Scegli il tuo gioco!</h2>
+    <p>Benvenuto nella nostra sala giochi!</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
